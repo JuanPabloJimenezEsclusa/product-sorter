@@ -100,7 +100,7 @@ class HexagonalArchitectureTest {
     .should().onlyDependOnClassesThat().resideInAnyPackage(concat(
       DOMAIN, APPLICATION, API_SPEC, ADAPTER_REST,
       "org.springframework.(beans|context|core.convert|http|security|stereotype|web)..",
-      "com.fasterxml.jackson.(databind|datatype)..",
+      "tools.jackson.databind..",
       "jakarta.(servlet|validation)..",
       "org.springdoc..",
       "io.swagger..",
