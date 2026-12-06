@@ -68,8 +68,8 @@
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
 
-    <openapi-generator.version>7.27.0</openapi-generator.version>
-    <springdoc.version>3.2.0</springdoc.version>
+    <openapi-generator.version>7.28.0</openapi-generator.version>
+    <springdoc.version>3.2.1</springdoc.version>
     <swagger-annotations.version>2.2.56</swagger-annotations.version>
     <loki-logback-appender.version>2.1.0</loki-logback-appender.version>
     <jackson-databind-nullable.version>0.2.13</jackson-databind-nullable.version>
@@ -87,7 +87,7 @@
     <maven-surefire-report-plugin.version>3.6.1</maven-surefire-report-plugin.version>
     <dependency-check-maven.version>13.0.0</dependency-check-maven.version>
 
-    <instancio.version>6.2.1</instancio.version>
+    <instancio.version>6.2.2</instancio.version>
     <archunit.version>1.5.1</archunit.version>
     <rest-assured.version>6.3.0</rest-assured.version>
     <pitest-maven.version>1.30.2</pitest-maven.version>
@@ -308,8 +308,8 @@
                       <exclude>io.prometheus:prometheus-metrics-exposition-formats</exclude>
                       <exclude>io.prometheus:prometheus-metrics-tracer-common</exclude>
                       <exclude>ch.qos.logback:logback-classic</exclude>
-                      <exclude>com.fasterxml.jackson.datatype:jackson-datatype-jsr310</exclude>
-                      <exclude>com.fasterxml.jackson.dataformat:jackson-dataformat-yaml</exclude>
+                      <exclude>tools.jackson.core:jackson-databind</exclude>
+                      <exclude>tools.jackson.dataformat:jackson-dataformat-yaml</exclude>
                     </excludes>
                   </requireUpperBoundDeps>
                   <requireMavenVersion>
