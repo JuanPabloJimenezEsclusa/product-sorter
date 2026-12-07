@@ -157,7 +157,7 @@ services:
     <<: *default-resources
 
   loki:
-    image: grafana/loki:3.7.10
+    image: grafana/loki:3.7.11
     container_name: product-sorter-loki
     restart: unless-stopped
     ports: ["3100:3100"]
