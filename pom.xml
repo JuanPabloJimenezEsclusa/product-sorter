@@ -77,11 +77,11 @@
     <jackson-2-bom.version>2.22.1</jackson-2-bom.version>
 
     <jacoco-maven-plugin.version>0.8.16</jacoco-maven-plugin.version>
-    <checkstyle.version>14.4.0</checkstyle.version>
+    <checkstyle.version>14.5.0</checkstyle.version>
     <maven-checkstyle-plugin.version>3.6.0</maven-checkstyle-plugin.version>
     <rewrite-maven-plugin.version>6.46.1</rewrite-maven-plugin.version>
     <sonar-maven-plugin.version>5.9.0.7382</sonar-maven-plugin.version>
-    <git-changelog-maven-plugin.version>2.5.6</git-changelog-maven-plugin.version>
+    <git-changelog-maven-plugin.version>2.5.7</git-changelog-maven-plugin.version>
     <maven-site-plugin.version>3.22.0</maven-site-plugin.version>
     <maven-jxr-plugin.version>3.6.0</maven-jxr-plugin.version>
     <maven-surefire-report-plugin.version>3.6.1</maven-surefire-report-plugin.version>
@@ -89,7 +89,7 @@
 
     <instancio.version>6.2.2</instancio.version>
     <archunit.version>1.5.1</archunit.version>
-    <rest-assured.version>6.3.0</rest-assured.version>
+    <rest-assured.version>7.0.0</rest-assured.version>
     <pitest-maven.version>1.30.2</pitest-maven.version>
     <mockwebserver.version>5.5.1</mockwebserver.version>
     <surefire.excludedGroups>chaos</surefire.excludedGroups>
