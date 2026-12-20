@@ -76,7 +76,7 @@ class DataStoreChaosTest {
   private static final Network NETWORK = Network.newNetwork();
 
   @Container
-  static MongoDBContainer mongodb = new MongoDBContainer("mongo:8.3.7-noble")
+  static MongoDBContainer mongodb = new MongoDBContainer("mongo:9.0.2-noble")
     .withEnv("GLIBC_TUNABLES", "glibc.pthread.rseq=1")
     .withNetwork(NETWORK).withNetworkAliases("mongo").withExposedPorts(27017);
 
@@ -85,7 +85,7 @@ class DataStoreChaosTest {
     .withNetwork(NETWORK).withNetworkAliases("redis").withExposedPorts(6379);
 
   @Container
-  static ToxiproxyContainer toxiProxy = new ToxiproxyContainer("ghcr.io/shopify/toxiproxy:2.12.0")
+  static ToxiproxyContainer toxiProxy = new ToxiproxyContainer("ghcr.io/shopify/toxiproxy:2.13.0")
     .withNetwork(NETWORK).withExposedPorts(8474, 8666, 8667);
 
   private static Proxy mongoProxy;
