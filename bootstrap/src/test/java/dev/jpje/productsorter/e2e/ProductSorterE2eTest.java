@@ -36,8 +36,8 @@ import dev.jpje.productsorter.domain.vo.SalesUnits;
 import dev.jpje.productsorter.domain.vo.Size;
 import dev.jpje.productsorter.domain.vo.Stock;
 import dev.jpje.productsorter.domain.vo.StockBySize;
+import io.restassured.common.config.NumberReturnType;
 import io.restassured.path.json.config.JsonPathConfig;
-import io.restassured.path.json.config.JsonPathConfig.NumberReturnType;
 import org.hamcrest.Matchers;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Nested;
@@ -91,7 +91,7 @@ class ProductSorterE2eTest {
   }
 
   @Container
-  static MongoDBContainer mongodb = new MongoDBContainer("mongo:8.3.7-noble")
+  static MongoDBContainer mongodb = new MongoDBContainer("mongo:9.0.2-noble")
     .withEnv("GLIBC_TUNABLES", "glibc.pthread.rseq=1");
 
   @DynamicPropertySource
