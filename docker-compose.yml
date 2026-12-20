@@ -85,7 +85,7 @@ services:
     <<: *default-resources
 
   keycloak:
-    image: quay.io/keycloak/keycloak:26.8.2-3
+    image: quay.io/keycloak/keycloak:26.8.2-4
     container_name: product-sorter-keycloak
     restart: unless-stopped
     ports: ["8081:8080"]
@@ -104,7 +104,7 @@ services:
         reservations: { cpus: "1", memory: "1024M" }
 
   otel-collector:
-    image: otel/opentelemetry-collector-contrib:0.166.0-386
+    image: otel/opentelemetry-collector-contrib:0.167.0-386
     container_name: product-sorter-otel
     restart: unless-stopped
     ports: ["4318:4318"]
@@ -146,7 +146,7 @@ services:
     <<: *default-resources
 
   tempo:
-    image: grafana/tempo:3.1.1
+    image: grafana/tempo:3.1.2
     container_name: product-sorter-tempo
     restart: unless-stopped
     ports: ["3200:3200"]
@@ -180,7 +180,7 @@ services:
     <<: *default-resources
 
   grafana:
-    image: grafana/grafana:13.3.2
+    image: grafana/grafana:13.4.0
     container_name: product-sorter-grafana
     restart: unless-stopped
     ports: ["3000:3000"]
